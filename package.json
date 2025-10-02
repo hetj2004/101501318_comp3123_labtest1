@@ -1,0 +1,14 @@
+{
+  "name": "101501318_comp3123_labtest1",
+  "version": "1.0.0",
+  "description": "COMP3123 Lab Test 1 - JavaScript (ES6) and Node.js",
+  "main": "lowercase.js",
+  "scripts": {
+    "q1": "node lowercase.js",
+    "q2": "node callbacks.js",
+    "q3:add": "node addLogs.js",
+    "q3:remove": "node removeLogs.js"
+  },
+  "author": "101501318",
+  "license": "ISC"
+}
